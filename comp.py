@@ -51,7 +51,8 @@ def audio():
     for i,s in enumerate(SC):
         D=s['dur']; a=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',f'{A}/v{i}.mp3','-ac','1','-ar',str(SR),'-f','f32le','-']),np.float32); k=int(x*SR); a=a[:n-k]; vo[k:k+len(a)]+=a; ty=s['id']
         if i: add(whoosh(.4),x-.38,.15); add(boom(1.1,58),x,.2)
-        if ty in('hook','end'): add(buzz(D),x,.055 if ty=='hook' else .03)
+        bz=E.get('buzz',480)
+        if ty in('hook','end'): add(buzz(D,bz),x,.055 if ty=='hook' else .03)
         if ty=='hook': add(boom(1.8,42),x+.02,.4)
         if ty=='fly': add(buzz(D,500),x,.13)
         if ty=='breath': add(buzz(D,510),x,.05); [add(bp(nz(1.5),300,1600)*np.sin(np.linspace(0,np.pi,int(1.5*SR))),x+.2+h,.10) for h in(0,2.1)]
@@ -59,6 +60,10 @@ def audio():
         if ty=='saw': [add(bp(nz(.09),900,5000)*np.exp(-np.arange(int(.09*SR))/SR*25),x+.2+h*.209,.09) for h in range(int(2.6/.209))]
         if ty=='suck': add(bp(nz(D-1.7),200,900)*env(D-1.7)*(1+.6*np.sin(np.arange(int((D-1.7)*SR))/SR*2*np.pi*1.5)),x+1.6,.09); [add(boom(.3,60),x+.5+h*.8,.16) for h in range(6)]
         if ty=='ayat': add(boom(2.5,40),x,.25)
+        if ty=='eyes': [add(np.sin(2*np.pi*(700+90*h)*np.arange(int(.12*SR))/SR)*np.exp(-np.arange(int(.12*SR))/SR*30),x+.75+.22*h,.10) for h in range(5)]
+        if ty in('crop','spoon'): add(bp(nz(D-.5),150,700)*env(D-.5)*(1+.7*np.sin(np.arange(int((D-.5)*SR))/SR*2*np.pi*2.2)),x+.3,.07)
+        if ty=='dance': add(buzz(D,bz)*(.55+.45*np.sign(np.sin(np.arange(int(D*SR))/SR*2*np.pi*1.1))),x,.07)
+        if ty=='comb': [add(np.sin(2*np.pi*np.cumsum(260+30*(h%5)+200*np.exp(-np.arange(int(.10*SR))/SR*30))/SR)*np.exp(-np.arange(int(.10*SR))/SR*30),x+.3+h*.24,.09) for h in range(int((D-.6)/.24))]
         x+=D
     # soft wordless pad: no drums, no tune
     pad=sum(v*np.sin(2*np.pi*f*tt+.8*np.sin(2*np.pi*.09*tt+f)) for f,v in((65.4,.5),(98,.35),(130.8,.25),(196,.12),(261.6,.05)))*(.7+.3*np.sin(2*np.pi*.07*tt))

@@ -1,0 +1,83 @@
+{
+ "id": "02-makkhi",
+ "title": "Ye nanhi si jaan naach kar raasta batati hai",
+ "caption": [
+  "Shehad ki makkhi ki 5 aankhein hoti hain, aur ye naach kar doosri makkhiyon ko phoolon ka raasta batati hai!",
+  "Un ke pait se ek mashroob nikalta hai jis mein logon ke liye shifa hai. (Surah An-Nahl 16:68-69)",
+  "Sochein: itni nanhi si makkhi ko ye ilm kis ne diya? 👇"
+ ],
+ "hashtags": "#khilqat3d #shehad #honeybee #quran #3danimation",
+ "sources": [
+  "https://honeybeenet.gsfc.nasa.gov/Honeybees/Basics.htm",
+  "https://content.ces.ncsu.edu/honey-bee-dance-language",
+  "https://www.livescience.com/37611-what-is-honey-honeybees.html",
+  "https://quran.com/16:68-69"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "یہ ننھی سی جان، ناچ کر راستہ بتاتی ہے!",
+   "ro": "Ye nanhi si jaan, naach kar raasta batati hai!"
+  },
+  {
+   "id": "eyes",
+   "ur": "اس کی دو نہیں، پوری پانچ آنکھیں ہیں۔",
+   "ro": "Is ki do nahi, poori paanch aankhein hain."
+  },
+  {
+   "id": "crop",
+   "ur": "اس کے جسم میں ایک الگ تھیلی ہے، جس میں یہ پھولوں کا رس بھر کر لاتی ہے۔",
+   "ro": "Is ke jism mein ek alag thaili hai, jis mein ye phoolon ka ras bhar kar laati hai."
+  },
+  {
+   "id": "dance",
+   "ur": "پھر چھتے پر ناچتی ہے۔ ناچ کا رخ بتاتا ہے، کہ پھول کس طرف ہیں، اور ناچ جتنا لمبا، پھول اتنے ہی دور!",
+   "ro": "Phir chhatte par naachti hai. Naach ka rukh batata hai, ke phool kis taraf hain, aur naach jitna lamba, phool utne hi door!"
+  },
+  {
+   "id": "comb",
+   "ur": "یہ موم سے چھ کونوں والے خانے بناتی ہے، اور ان میں شہد بھرتی ہے۔",
+   "ro": "Ye mom se chhe konon wale khaane banati hai, aur un mein shehad bharti hai."
+  },
+  {
+   "id": "spoon",
+   "ur": "اور پوری زندگی میں، ایک مکھی، چائے کے چمچ کا صرف بارہواں حصہ شہد بناتی ہے۔",
+   "ro": "Aur poori zindagi mein, ek makkhi, chaaye ke chamach ka sirf baarhwan hissa shehad banati hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کہ مکھیوں کے پیٹ سے ایک مشروب نکلتا ہے، جس میں لوگوں کے لیے شفا ہے۔",
+   "ro": "Allah Quran mein farmata hai, ke makkhiyon ke pait se ek mashroob nikalta hai, jis mein logon ke liye shifa hai."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، اتنی ننھی سی مکھی کو، یہ سارا علم کس نے دیا؟",
+   "ro": "Sochein, itni nanhi si makkhi ko, ye saara ilm kis ne diya?"
+  }
+ ],
+ "key": [
+  "naach",
+  "raasta",
+  "paanch",
+  "aankhein",
+  "thaili",
+  "ras",
+  "phoolon",
+  "phool",
+  "rukh",
+  "lamba",
+  "door",
+  "chhe",
+  "khaane",
+  "shehad",
+  "baarhwan",
+  "allah",
+  "quran",
+  "mashroob",
+  "shifa",
+  "makkhi",
+  "ilm",
+  "kis"
+ ],
+ "buzz": 230
+}
