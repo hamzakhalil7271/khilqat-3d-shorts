@@ -1,0 +1,75 @@
+{
+ "id": "a002-bird",
+ "subject": "bird",
+ "title": "Parinday ki gardan mein insaanon ke muqablay mein teen guna zyada haddiyan hoti hain!",
+ "hashtags": "#khilqat3d #parinda #bird #quran #3danimation",
+ "caption": [
+  "Parinday ki gardan mein insaanon ke muqablay mein teen guna zyada haddiyan hoti hain! Saans baahar nikaaltay huay bhi parinday ke phephron mein mehfooz taaza hawa daakhil hoti rehti hai.",
+  "Kya unhon ne apne oopar par phailaye parindon ko nahi dekha? Unhein Rahman ke siwa koi nahi thaamta. (Surah Al-Mulk 67:19)",
+  "Sochein, ye saara kamaal, khud bakhud kaise ho sakta hai? 👇"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bird_anatomy",
+  "https://en.wikipedia.org/wiki/Bird",
+  "https://quran.com/67:19"
+ ],
+ "key": [
+  "parinday",
+  "dhaancha",
+  "gardan",
+  "khopri",
+  "theliyan",
+  "patthay",
+  "haddiyan",
+  "phephron",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "flip": 0,
+ "by": "gemini",
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "08-parinda:hook",
+   "ur": "پرندے کی گردن میں انسانوں کے مقابلے میں تین گنا زیادہ ہڈیاں ہوتی ہیں!",
+   "ro": "Parinday ki gardan mein insaanon ke muqablay mein teen guna zyada haddiyan hoti hain!",
+   "tag": ""
+  },
+  {
+   "id": "air",
+   "src": "08-parinda:air",
+   "ur": "سانس باہر نکالتے ہوئے بھی پرندے کے پھیپھڑوں میں محفوظ تازہ ہوا داخل ہوتی رہتی ہے۔",
+   "ro": "Saans baahar nikaaltay huay bhi parinday ke phephron mein mehfooz taaza hawa daakhil hoti rehti hai.",
+   "tag": "TAAZA HAWA"
+  },
+  {
+   "id": "end",
+   "src": "08-parinda:end",
+   "ur": "ایک عام پرندے کی کھوپڑی کا وزن اس کے پورے جسم کا صرف ایک فیصد ہوتا ہے۔",
+   "ro": "Ek aam parinday ki khopri ka wazan us ke pooray jism ka sirf ek feesad hota hai.",
+   "tag": "1 FEESAD"
+  },
+  {
+   "id": "feather",
+   "src": "08-parinda:feather",
+   "ur": "زیادہ تر پرندوں کے جسم میں تقریباً ایک سو پچہتر مختلف پٹھے پائے جاتے ہیں۔",
+   "ro": "Zyada tar parindon ke jism mein taqreeban ek sau pachhattar mukhtalif patthay paaye jaatay hain.",
+   "tag": "175 PATTHAY"
+  },
+  {
+   "id": "ayat",
+   "src": "08-parinda:ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کیا انہوں نے اپنے اوپر، پر پھیلائے پرندوں کو نہیں دیکھا؟ انہیں رحمان کے سوا، کوئی نہیں تھامتا۔",
+   "ro": "Allah Quran mein farmata hai, kya unhon ne apne oopar, par phailaye parindon ko nahi dekha? Unhein Rahman ke siwa, koi nahi thaamta."
+  },
+  {
+   "id": "end2",
+   "src": "08-parinda:hook",
+   "ur": "سوچیں، یہ سارا کمال، خود بخود کیسے ہو سکتا ہے؟",
+   "ro": "Sochein, ye saara kamaal, khud bakhud kaise ho sakta hai?",
+   "tag": ""
+  }
+ ]
+}

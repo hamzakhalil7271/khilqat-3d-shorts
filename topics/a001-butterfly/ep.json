@@ -1,0 +1,75 @@
+{
+ "id": "a001-butterfly",
+ "subject": "butterfly",
+ "title": "Titliyaan apne paon ki madad se khane ka zaiqa mehsus karti hain!",
+ "hashtags": "#khilqat3d #titli #butterfly #quran #3danimation",
+ "caption": [
+  "Titliyaan apne paon ki madad se khane ka zaiqa mehsus karti hain! Ye keere insaan ke paseene mein maujood namak ki wajah se is par baithte hain.",
+  "Us din log bikhre hue parwanon ki tarah honge. (Surah Al-Qari'ah 101:4)",
+  "Sochein, itni mukammal takhleeq, kis ne banayi? 👇"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Butterfly",
+  "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+  "https://quran.com/101:4"
+ ],
+ "key": [
+  "titliyaan",
+  "paon",
+  "zaiqa",
+  "sooraj",
+  "ande",
+  "goond",
+  "aqsaam",
+  "taangein",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "flip": 1,
+ "by": "gemini",
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "12-titli:hook",
+   "ur": "تتلیاں اپنے پاؤں کی مدد سے کھانے کا ذائقہ محسوس کرتی ہیں!",
+   "ro": "Titliyaan apne paon ki madad se khane ka zaiqa mehsus karti hain!",
+   "tag": ""
+  },
+  {
+   "id": "end",
+   "src": "12-titli:end",
+   "ur": "یہ کیڑے انسان کے پسینے میں موجود نمک کی وجہ سے اس پر بیٹھتے ہیں۔",
+   "ro": "Ye keere insaan ke paseene mein maujood namak ki wajah se is par baithte hain.",
+   "tag": "PASEENA AUR NAMAK"
+  },
+  {
+   "id": "build",
+   "src": "12-titli:build",
+   "ur": "تتلیاں سفر کے دوران صحیح سمت معلوم کرنے کے لیے سورج کا استعمال کرتی ہیں۔",
+   "ro": "Titliyaan safar ke dauran sahi simt maloom karne ke liye sooraj ka istemal karti hain.",
+   "tag": "SOORAJ KA RASTA"
+  },
+  {
+   "id": "soup",
+   "src": "12-titli:soup",
+   "ur": "تتلی کے انڈے ایک خاص گوند کی مدد سے پتے پر مضبوطی سے چپک جاتے ہیں۔",
+   "ro": "Titli ke ande ek khas goond ki madad se patte par mazbootey se chipak jaate hain.",
+   "tag": "KHAS GOOND"
+  },
+  {
+   "id": "ayat",
+   "src": "12-titli:ayat",
+   "ur": "قرآن میں ہے، کہ قیامت کے دن لوگ، بکھرے ہوئے پروانوں کی طرح ہوں گے۔",
+   "ro": "Quran mein hai, ke qayamat ke din log, bikhre hue parwanon ki tarah hon ge."
+  },
+  {
+   "id": "end2",
+   "src": "12-titli:hook",
+   "ur": "سوچیں، اتنی مکمل تخلیق، کس نے بنائی؟",
+   "ro": "Sochein, itni mukammal takhleeq, kis ne banayi?",
+   "tag": ""
+  }
+ ]
+}
