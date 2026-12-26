@@ -1,7 +1,7 @@
-"""pull.py : copies new automatic scripts (plain JSON data) from the writer repo into topics/. Never fails the run."""
-import json,os,re,urllib.request
-B='https://raw.githubusercontent.com/hamzakhalil7271/faida-3d-shorts/main/khilqat/'
-get=lambda p:json.load(urllib.request.urlopen(urllib.request.Request(B+p,headers={'User-Agent':'khilqat-pull'}),timeout=60))
+"""pull.py : copies new automatic scripts (plain JSON data) from writer/ into topics/. Never fails the run."""
+import json,os,re
+B=os.path.join(os.path.dirname(os.path.abspath(__file__)),'writer')
+get=lambda p:json.load(open(os.path.join(B,p),encoding='utf-8'))
 STUB="import os,sys\nsys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))\nimport auto\nauto.main()\n"
 def clean(E,i,K):
     k=K[E['subject']]; assert E['id']==i; o={}
