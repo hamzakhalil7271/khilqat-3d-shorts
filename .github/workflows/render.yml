@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       topic: {description: 'Topic number or id (empty = next one)', required: false, default: ''}
+  schedule:
+    - cron: '20 21 * * *'   # daily: makes the next topic that is not in ready/, or nothing when none is waiting
 permissions: {contents: write, issues: write}
 concurrency: {group: make, cancel-in-progress: false}
 env: {PYTHONUNBUFFERED: '1', APT: 'libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 ffmpeg'}
@@ -65,3 +67,12 @@ jobs:
           gh release create "$ID" "$ID.mp4" "$ID-cover.jpg" -t "$ID" -n "Khilqat 3D"
           git config user.name khilqat-bot; git config user.email khilqat-bot@users.noreply.github.com
           git add ready; git commit -qm "Ready: $ID"; for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 7; done; exit 1
+  report:
+    needs: [plan, render, finish]
+    if: failure()
+    runs-on: ubuntu-24.04
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - run: >-
+          gh issue create -R "$GITHUB_REPOSITORY" -t "Khilqat 3D video failed"
+          -b "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
