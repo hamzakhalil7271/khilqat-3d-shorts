@@ -3,84 +3,48 @@
  "scenes": [
   {
    "id": "hook",
-   "ur": "رکیں! دنیا کا سب سے خطرناک جانور، شیر نہیں، یہ ہے!",
-   "ro": "Rukein! Duniya ka sab se khatarnak janwar, sher nahi, ye hai!",
-   "tone": [
-    6,
-    4
-   ]
+   "ur": "دنیا کا سب سے خطرناک جانور، شیر نہیں، یہ ہے!",
+   "ro": "Duniya ka sab se khatarnak janwar, sher nahi, ye hai!"
   },
   {
    "id": "fan",
-   "ur": "اس کے منہ میں ایک نہیں، پوری چھ سوئیاں ہیں!",
-   "ro": "Is ke munh mein ek nahi, poori chhe suiyan hain!",
-   "tone": [
-    2,
-    8
-   ]
+   "ur": "اس کے منہ میں ایک نہیں، پوری چھ سوئیاں ہیں۔",
+   "ro": "Is ke munh mein ek nahi, poori chhe suiyan hain."
   },
   {
    "id": "saw",
-   "ur": "دو سوئیاں آری کی طرح جلد کاٹتی ہیں، اور دو، اسے کھول کر رکھتی ہیں۔",
-   "ro": "Do suiyan aari ki tarah jild kaatti hain, aur do, ise khol kar rakhti hain.",
-   "tone": [
-    6,
-    -2
-   ]
+   "ur": "دو سوئیاں آری کی طرح جلد کاٹتی ہیں، اور دو جلد کو کھول کر رکھتی ہیں۔",
+   "ro": "Do suiyan aari ki tarah jild kaatti hain, aur do jild ko khol kar rakhti hain."
   },
   {
    "id": "suck",
-   "ur": "پانچویں سوئی، نالی ڈھونڈ کر خون کھینچتی ہے، اور چھٹی، ایسا لعاب ڈالتی ہے، کہ خون جمنے ہی نہ پائے!",
-   "ro": "Paanchwin sui, naali dhoond kar khoon kheenchti hai, aur chhati, aisa luaab daalti hai, ke khoon jamne hi na paaye!",
-   "tone": [
-    8,
-    0
-   ]
+   "ur": "پانچویں سوئی نالی ڈھونڈ کر خون کھینچتی ہے، اور چھٹی ایسا لعاب ڈالتی ہے، کہ خون جمنے نہ پائے۔",
+   "ro": "Paanchwin sui naali dhoond kar khoon kheenchti hai, aur chhati aisa luaab daalti hai, ke khoon jamne na paaye."
   },
   {
    "id": "fly",
-   "ur": "اور اس کے پر؟ ایک سیکنڈ میں، تقریباً پانچ سو بار پھڑکتے ہیں!",
-   "ro": "Aur is ke par? Ek second mein, taqreeban paanch sau baar pharakte hain!",
-   "tone": [
-    9,
-    8
-   ]
+   "ur": "اس کے پر، ایک سیکنڈ میں تقریباً پانچ سو بار پھڑکتے ہیں۔",
+   "ro": "Is ke par, ek second mein taqreeban paanch sau baar pharakte hain."
   },
   {
    "id": "breath",
-   "ur": "لائٹ بند کر دیں، پھر بھی، یہ آپ کی سانس کا پیچھا کر کے، آپ تک پہنچ جاتی ہے۔",
-   "ro": "Light band kar dein, phir bhi, ye aap ki saans ka peecha kar ke, aap tak pahunch jaati hai.",
-   "tone": [
-    0,
-    -8
-   ]
+   "ur": "اندھیرے میں بھی، یہ آپ کی سانس کا پیچھا کر کے، آپ تک پہنچ جاتی ہے۔",
+   "ro": "Andhere mein bhi, ye aap ki saans ka peecha kar ke, aap tak pahunch jaati hai."
   },
   {
    "id": "eggs",
-   "ur": "اور خون صرف مادہ پیتی ہے! وہ بھی اپنے لیے نہیں، اپنے انڈوں کے لیے۔",
-   "ro": "Aur khoon sirf maada peeti hai! Wo bhi apne liye nahi, apne andon ke liye.",
-   "tone": [
-    2,
-    2
-   ]
+   "ur": "اور خون صرف مادہ پیتی ہے، اپنا پیٹ بھرنے نہیں، اپنے انڈوں کے لیے۔",
+   "ro": "Aur khoon sirf maada peeti hai, apna pait bharne nahi, apne andon ke liye."
   },
   {
    "id": "ayat",
    "ur": "اللہ قرآن میں فرماتا ہے، کہ وہ مچھر کی مثال دینے سے نہیں شرماتا۔",
-   "ro": "Allah Quran mein farmata hai, ke wo machhar ki misaal dene se nahi sharmata.",
-   "tone": [
-    -8,
-    -8
-   ]
+   "ro": "Allah Quran mein farmata hai, ke wo machhar ki misaal dene se nahi sharmata."
   },
   {
    "id": "end",
-   "ur": "جسے ہم ایک ہاتھ سے مار دیتے ہیں، ذرا سوچیں، اس میں اتنی کاریگری، کس نے رکھی؟",
-   "ro": "Jise hum ek haath se maar dete hain, zara sochein, is mein itni kaarigari, kis ne rakhi?",
-   "tone": [
-    -4,
-    0
-   ]
+   "ur": "جسے ہم ایک ہاتھ سے مار دیتے ہیں، سوچیں، اس میں اتنی کاریگری کس نے رکھی؟",
+   "ro": "Jise hum ek haath se maar dete hain, sochein, is mein itni kaarigari kis ne rakhi?"
   }
  ],
  "key": [
@@ -103,10 +67,7 @@
   "quran",
   "machhar",
   "kaarigari",
-  "kis",
-  "rukein!",
-  "rukein",
-  "light"
+  "kis"
  ],
  "id": "01-machhar",
  "caption": [
