@@ -1,0 +1,63 @@
+{
+ "id": "07-aankh",
+ "title": "Aap ki aankh har cheez ulti dekhti hai!",
+ "caption": [
+  "Aankh ke parde par har tasveer ulti banti hai, aur dimaagh use seedha kar ke dikhata hai!",
+  "Kya Hum ne insaan ko do aankhein nahi di? (Surah Al-Balad 90:8)",
+  "Sochein: in do aankhon ka shukr hum ne kab ada kiya? 👇"
+ ],
+ "hashtags": "#khilqat3d #aankh #eye #quran #3danimation",
+ "sources": [
+  "https://nhm.ac.uk/discover/how-does-human-eye-work.html",
+  "https://pressbooks.cuny.edu/sensationandperception/chapter/eyeball-anatomy/",
+  "https://quran.com/90:8"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "آپ کی آنکھ، ہر چیز الٹی دیکھتی ہے!",
+   "ro": "Aap ki aankh, har cheez ulti dekhti hai!"
+  },
+  {
+   "id": "ray",
+   "ur": "روشنی اندر آتی ہے، اور پچھلے پردے پر، الٹی تصویر بناتی ہے۔",
+   "ro": "Roshni andar aati hai, aur pichle parde par, ulti tasveer banati hai."
+  },
+  {
+   "id": "brain",
+   "ur": "پھر آپ کا دماغ، اس تصویر کو سیدھا کر کے دکھاتا ہے۔",
+   "ro": "Phir aap ka dimaagh, is tasveer ko seedha kar ke dikhata hai."
+  },
+  {
+   "id": "blind",
+   "ur": "اور جہاں سے آنکھ کی تار نکلتی ہے، وہاں سے کچھ نظر نہیں آتا۔ دماغ وہ خالی جگہ، خود بھر دیتا ہے۔",
+   "ro": "Aur jahan se aankh ki taar nikalti hai, wahan se kuch nazar nahi aata. Dimaagh wo khaali jagah, khud bhar deta hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں پوچھتا ہے، کیا ہم نے انسان کو، دو آنکھیں نہیں دیں؟",
+   "ro": "Allah Quran mein poochta hai, kya Hum ne insaan ko, do aankhein nahi deen?"
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، ان دو آنکھوں کا شکر، ہم نے کب ادا کیا؟",
+   "ro": "Sochein, in do aankhon ka shukr, hum ne kab ada kiya?"
+  }
+ ],
+ "key": [
+  "aankh",
+  "ulti",
+  "roshni",
+  "tasveer",
+  "dimaagh",
+  "seedha",
+  "taar",
+  "khaali",
+  "aankhein",
+  "shukr",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}

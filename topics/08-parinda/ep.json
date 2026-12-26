@@ -1,0 +1,63 @@
+{
+ "id": "08-parinda",
+ "title": "Parinday ki haddiyan andar se khaali kyun hoti hain?",
+ "caption": [
+  "Parinday ki kai haddiyan andar se khaali hoti hain, aur ek samandari parinday ka dhaancha us ke paron se bhi halka hota hai!",
+  "Kya unhon ne apne oopar par phailaye parindon ko nahi dekha? Unhein Rahman ke siwa koi nahi thaamta. (Surah Al-Mulk 67:19)",
+  "Agli baar parinda dekh kar kaun yaad aayega? 👇"
+ ],
+ "hashtags": "#khilqat3d #parinda #bird #quran #3danimation",
+ "sources": [
+  "https://web.stanford.edu/group/stanfordbirds/text/essays/Adaptations.html",
+  "https://quran.com/67:19"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "پرندے کی کئی ہڈیاں، اندر سے خالی ہوتی ہیں!",
+   "ro": "Parinday ki kai haddiyan, andar se khaali hoti hain!"
+  },
+  {
+   "id": "bone",
+   "ur": "ان کے اندر ننھے ستون ہوتے ہیں، جو ہڈی کو مڑنے نہیں دیتے۔",
+   "ro": "Un ke andar nanhe sutoon hote hain, jo haddi ko murne nahi dete."
+  },
+  {
+   "id": "feather",
+   "ur": "ایک سمندری پرندے کا پورا ڈھانچہ، اس کے پروں سے بھی ہلکا ہوتا ہے۔",
+   "ro": "Ek samandari parinday ka poora dhaancha, us ke paron se bhi halka hota hai."
+  },
+  {
+   "id": "air",
+   "ur": "اور اس کے پھیپھڑوں میں ہوا، صرف ایک ہی سمت میں چلتی ہے۔",
+   "ro": "Aur us ke phephron mein hawa, sirf ek hi simt mein chalti hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کیا انہوں نے اپنے اوپر، پر پھیلائے پرندوں کو نہیں دیکھا؟ انہیں رحمان کے سوا، کوئی نہیں تھامتا۔",
+   "ro": "Allah Quran mein farmata hai, kya unhon ne apne oopar, par phailaye parindon ko nahi dekha? Unhein Rahman ke siwa, koi nahi thaamta."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، اگلی بار کوئی پرندہ اڑتا دیکھیں، تو کون یاد آئے گا؟",
+   "ro": "Sochein, agli baar koi parinda urta dekhein, to kaun yaad aaye ga?"
+  }
+ ],
+ "key": [
+  "haddiyan",
+  "khaali",
+  "sutoon",
+  "dhaancha",
+  "halka",
+  "hawa",
+  "simt",
+  "parindon",
+  "rahman",
+  "thaamta",
+  "kaun",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}

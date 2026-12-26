@@ -1,0 +1,67 @@
+{
+ "id": "06-oont",
+ "title": "Oont ke kohaan mein paani nahi hota!",
+ "caption": [
+  "Oont ka kohaan paani se nahi, charbi se bhara hota hai, aur ye ret ke toofan mein apni naak poori band kar leta hai!",
+  "Kya ye oonton ko nahi dekhte ke wo kaise paida kiye gaye? (Surah Al-Ghashiyah 88:17)",
+  "Sochein: registan ke liye itna mukammal janwar kis ne banaya? 👇"
+ ],
+ "hashtags": "#khilqat3d #oont #camel #quran #3danimation",
+ "sources": [
+  "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+  "https://quran.com/88:17"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "ریگستان کا یہ جہاز، اپنے کوہان میں پانی نہیں رکھتا!",
+   "ro": "Registan ka ye jahaaz, apne kohaan mein paani nahi rakhta!"
+  },
+  {
+   "id": "fat",
+   "ur": "اس میں چربی ہوتی ہے، جو بھوک اور پیاس میں طاقت بن جاتی ہے۔",
+   "ro": "Is mein charbi hoti hai, jo bhook aur pyaas mein taaqat ban jaati hai."
+  },
+  {
+   "id": "nose",
+   "ur": "ریت کا طوفان آئے، تو یہ اپنی ناک پوری بند کر لیتا ہے۔",
+   "ro": "Ret ka toofan aaye, to ye apni naak poori band kar leta hai."
+  },
+  {
+   "id": "lash",
+   "ur": "اور لمبی پلکیں، اس کی آنکھوں کو ریت سے بچاتی ہیں۔",
+   "ro": "Aur lambi palkein, is ki aankhon ko ret se bachaati hain."
+  },
+  {
+   "id": "walk",
+   "ur": "یہ اپنے وزن کا تیس فیصد تک پانی کھو کر بھی، زندہ رہ سکتا ہے۔",
+   "ro": "Ye apne wazan ka tees feesad tak paani kho kar bhi, zinda reh sakta hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کیا یہ اونٹوں کو نہیں دیکھتے، کہ وہ کیسے پیدا کیے گئے؟",
+   "ro": "Allah Quran mein farmata hai, kya ye oonton ko nahi dekhte, ke wo kaise paida kiye gaye?"
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، ریگستان کے لیے اتنا مکمل جانور، کس نے بنایا؟",
+   "ro": "Sochein, registan ke liye itna mukammal janwar, kis ne banaya?"
+  }
+ ],
+ "key": [
+  "kohaan",
+  "paani",
+  "charbi",
+  "taaqat",
+  "naak",
+  "band",
+  "palkein",
+  "tees",
+  "feesad",
+  "oonton",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}

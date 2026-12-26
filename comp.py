@@ -73,6 +73,16 @@ def audio():
         if ty=='wings': add(buzz(D,bz),x,.13)
         if ty=='fall': add(whoosh(.8),x+D*.02,.22); add(boom(1.6,44),x+D*.23,.34); [add(bp(nz(.10),1500,7000)*np.exp(-np.arange(int(.10*SR))/SR*45),x+D*.24+h*.11,.08*.88**h) for h in range(14)]
         if ty=='comb': [add(np.sin(2*np.pi*np.cumsum(260+30*(h%5)+200*np.exp(-np.arange(int(.10*SR))/SR*30))/SR)*np.exp(-np.arange(int(.10*SR))/SR*30),x+.3+h*.24,.09) for h in range(int((D-.6)/.24))]
+        liq=lambda f=1.8,v=.07: add(bp(nz(D-.5),150,700)*env(D-.5)*(1+.7*np.sin(np.arange(int((D-.5)*SR))/SR*2*np.pi*f)),x+.3,v)
+        wind=lambda v=.08: add(bp(nz(D),250,1100)*env(D)*(.6+.4*np.sin(np.arange(int(D*SR))/SR*2*np.pi*.5)),x,v)
+        def lub(bpm,v=.26): [(add(boom(.35,52),x+.15+h*60/bpm,v),add(boom(.25,64),x+.15+h*60/bpm+.22*72/max(72,bpm),v*.6)) for h in range(int((D-.5)*bpm/60))]
+        if ty in('nose','lash','walk','feather'): wind()
+        if ty in('water','drink','soup','tongue','divide','form','tide'): liq()
+        if ty in('call','rumble'): [add(np.sin(2*np.pi*np.cumsum((95 if ty=='call' else 62)*(1+.25*np.sin(np.linspace(0,np.pi,int(1.5*SR)))))/SR)*np.sin(np.linspace(0,np.pi,int(1.5*SR)))**.5,x+.3+h,.16) for h in np.arange(0,max(.1,D-1.8),1.8)]
+        if ty in('ray','brain','blind','life','spark'): tick(980,.035,.19)
+        if ty=='beat': lub(115)
+        if ty=='hrt': lub(48)
+        if ty=='pump' or (E.get('beat') and ty in('hook','spark','ayat','end')): lub(72)
         x+=D
     # soft wordless pad: no drums, no tune
     pad=sum(v*np.sin(2*np.pi*f*tt+.8*np.sin(2*np.pi*.09*tt+f)) for f,v in((65.4,.5),(98,.35),(130.8,.25),(196,.12),(261.6,.05)))*(.7+.3*np.sin(2*np.pi*.07*tt))

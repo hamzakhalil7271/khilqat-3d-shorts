@@ -1,0 +1,59 @@
+{
+ "id": "15-dil",
+ "title": "Aap ka dil aaj 1 lakh baar dharkega!",
+ "caption": [
+  "Aap ka dil din mein taqreeban 1 lakh baar dharakta hai, aur har minute 5 liter se zyada khoon pump karta hai!",
+  "Sun lo, dilon ko sukoon Allah ke zikr hi se milta hai. (Surah Ar-Ra'd 13:28)",
+  "Aaj aap ke dil ne Allah ko kitni baar yaad kiya? 👇"
+ ],
+ "hashtags": "#khilqat3d #dil #heart #quran #3danimation",
+ "sources": [
+  "https://health.clevelandclinic.org/facts-about-the-heart",
+  "https://quran.com/13:28"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "آپ کا دل، آج ایک لاکھ بار دھڑکے گا!",
+   "ro": "Aap ka dil, aaj ek laakh baar dharke ga!"
+  },
+  {
+   "id": "pump",
+   "ur": "اور یہ ہر منٹ میں، پانچ لیٹر سے زیادہ خون پمپ کرتا ہے۔",
+   "ro": "Aur ye har minute mein, paanch liter se zyada khoon pump karta hai."
+  },
+  {
+   "id": "spark",
+   "ur": "اس کے اندر، اپنا بجلی کا نظام ہے۔ اسی لیے یہ جسم سے باہر بھی، دھڑک سکتا ہے۔",
+   "ro": "Is ke andar, apna bijli ka nizaam hai. Isi liye ye jism se baahar bhi, dharak sakta hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، سن لو، دلوں کو سکون، اللہ کے ذکر ہی سے ملتا ہے۔",
+   "ro": "Allah Quran mein farmata hai, sun lo, dilon ko sukoon, Allah ke zikr hi se milta hai."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، آج آپ کے دل نے، اللہ کو کتنی بار یاد کیا؟",
+   "ro": "Sochein, aaj aap ke dil ne, Allah ko kitni baar yaad kiya?"
+  }
+ ],
+ "key": [
+  "dil",
+  "laakh",
+  "baar",
+  "paanch",
+  "liter",
+  "khoon",
+  "bijli",
+  "dilon",
+  "sukoon",
+  "zikr",
+  "yaad",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "beat": 1
+}

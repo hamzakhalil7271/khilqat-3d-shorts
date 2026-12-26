@@ -1,0 +1,57 @@
+{
+ "id": "16-kawwa",
+ "title": "Kawwa aap ka chehra kabhi nahi bhoolta!",
+ "caption": [
+  "Scientists ne dekha ke kawwe khatarnak insaan ka chehra saalon tak yaad rakhte hain!",
+  "Allah ne ek kawwa bheja jo zameen kured raha tha, taake use dikhaye ke wo apne bhai ko kaise dafan kare. (Surah Al-Ma'idah 5:31)",
+  "Insaan ko ye sabaq ek parinday se kyun mila? 👇"
+ ],
+ "hashtags": "#khilqat3d #kawwa #crow #quran #3danimation",
+ "sources": [
+  "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+  "https://quran.com/5:31"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "کوا آپ کا چہرہ یاد رکھتا ہے، اور دشمنی بھی!",
+   "ro": "Kawwa aap ka chehra yaad rakhta hai, aur dushmani bhi!"
+  },
+  {
+   "id": "mask",
+   "ur": "سائنسدانوں نے ماسک پہن کر تجربہ کیا، تو کوے اسی ماسک کو دیکھ کر، چیختے رہے۔",
+   "ro": "Sciencedanon ne mask pehan kar tajurba kiya, to kawwe usi mask ko dekh kar, cheekhte rahe."
+  },
+  {
+   "id": "years",
+   "ur": "اور یہ سلسلہ، سالوں تک چلتا رہا۔",
+   "ro": "Aur ye silsila, saalon tak chalta raha."
+  },
+  {
+   "id": "ayat",
+   "ur": "قرآن میں ہے، کہ اللہ نے ایک کوا بھیجا، جس نے زمین کرید کر، آدم کے بیٹے کو، دفن کرنے کا طریقہ دکھایا۔",
+   "ro": "Quran mein hai, ke Allah ne ek kawwa bheja, jis ne zameen kured kar, Aadam ke bete ko, dafan karne ka tareeqa dikhaya."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، انسان کو یہ سبق، ایک پرندے سے کیوں ملا؟",
+   "ro": "Sochein, insaan ko ye sabaq, ek parinday se kyun mila?"
+  }
+ ],
+ "key": [
+  "kawwa",
+  "chehra",
+  "yaad",
+  "dushmani",
+  "mask",
+  "saalon",
+  "zameen",
+  "dafan",
+  "sabaq",
+  "kyun",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}

@@ -1,0 +1,61 @@
+{
+ "id": "12-titli",
+ "title": "Titli banne se pehle keera khud ko ghol deta hai!",
+ "caption": [
+  "Khol ke andar keere ka zyada tar jism gaarhe soup jaisa ban jaata hai, aur usi se titli banti hai!",
+  "Us din log bikhre hue parwanon ki tarah honge. (Surah Al-Qari'ah 101:4)",
+  "Jo keere ko titli bana de, kya wo hamein dobara nahi utha sakta? 👇"
+ ],
+ "hashtags": "#khilqat3d #titli #butterfly #quran #3danimation",
+ "sources": [
+  "https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/",
+  "https://quran.com/101:4"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "تتلی بننے سے پہلے، یہ کیڑا خود کو گھول دیتا ہے!",
+   "ro": "Titli banne se pehle, ye keera khud ko ghol deta hai!"
+  },
+  {
+   "id": "soup",
+   "ur": "خول کے اندر، اس کا زیادہ تر جسم، گاڑھے سوپ جیسا بن جاتا ہے۔",
+   "ro": "Khol ke andar, is ka zyada tar jism, gaarhe soup jaisa ban jaata hai."
+  },
+  {
+   "id": "build",
+   "ur": "پھر چند ننھے خلیے، اسی سوپ سے، پر، ٹانگیں اور آنکھیں بناتے ہیں۔",
+   "ro": "Phir chand nanhe khaliye, isi soup se, par, taangein aur aankhein banate hain."
+  },
+  {
+   "id": "emerge",
+   "ur": "اور ایک دن، خول سے بالکل نئی مخلوق نکلتی ہے۔",
+   "ro": "Aur ek din, khol se bilkul nayi makhlooq nikalti hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "قرآن میں ہے، کہ قیامت کے دن لوگ، بکھرے ہوئے پروانوں کی طرح ہوں گے۔",
+   "ro": "Quran mein hai, ke qayamat ke din log, bikhre hue parwanon ki tarah hon ge."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، جو کیڑے کو تتلی بنا دے، کیا وہ ہمیں دوبارہ نہیں اٹھا سکتا؟",
+   "ro": "Sochein, jo keere ko titli bana de, kya wo hamein dobara nahi utha sakta?"
+  }
+ ],
+ "key": [
+  "titli",
+  "ghol",
+  "soup",
+  "khaliye",
+  "nayi",
+  "makhlooq",
+  "qayamat",
+  "parwanon",
+  "dobara",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}

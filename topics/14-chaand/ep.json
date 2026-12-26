@@ -1,0 +1,56 @@
+{
+ "id": "14-chaand",
+ "title": "Chaand har saal hum se door ja raha hai!",
+ "caption": [
+  "Chaand har saal taqreeban 3.8 cm hum se door hota ja raha hai!",
+  "Aur chaand ki Hum ne manzilein muqarrar kar di, yahan tak ke wo khajoor ki purani tehni jaisa ho jaata hai. (Surah Ya-Sin 36:39)",
+  "Chaand ko us ka raasta kis ne diya? 👇"
+ ],
+ "hashtags": "#khilqat3d #chaand #moon #quran #3danimation",
+ "sources": [
+  "https://www.space.com/astronomy/moon/the-moon-is-getting-slightly-farther-away-from-the-earth-each-year-a-physicist-explains-why",
+  "https://quran.com/36:39"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "چاند، ہر سال ہم سے دور جا رہا ہے!",
+   "ro": "Chaand, har saal hum se door ja raha hai!"
+  },
+  {
+   "id": "rate",
+   "ur": "ہر سال، تقریباً چار سینٹی میٹر۔",
+   "ro": "Har saal, taqreeban chaar centi meter."
+  },
+  {
+   "id": "tide",
+   "ur": "چاند سمندر کو اپنی طرف کھینچتا ہے، اور یہی ابھرا ہوا پانی، چاند کو آہستہ آہستہ دور دھکیلتا ہے۔",
+   "ro": "Chaand samandar ko apni taraf kheenchta hai, aur yahi ubhra hua paani, chaand ko aahista aahista door dhakelta hai."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کہ ہم نے چاند کی منزلیں مقرر کیں، یہاں تک کہ وہ، کھجور کی پرانی ٹہنی جیسا ہو جاتا ہے۔",
+   "ro": "Allah Quran mein farmata hai, ke Hum ne chaand ki manzilein muqarrar keen, yahan tak ke wo, khajoor ki purani tehni jaisa ho jaata hai."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، چاند کو اس کا راستہ، کس نے دیا؟",
+   "ro": "Sochein, chaand ko us ka raasta, kis ne diya?"
+  }
+ ],
+ "key": [
+  "chaand",
+  "door",
+  "chaar",
+  "samandar",
+  "paani",
+  "manzilein",
+  "khajoor",
+  "tehni",
+  "raasta",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}

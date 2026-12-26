@@ -1,0 +1,63 @@
+{
+ "id": "13-bacha",
+ "title": "Aap ki shuruaat sirf ek khaliye se hui!",
+ "caption": [
+  "Paanchwein hafte ke aakhir tak nanha sa dil ek minute mein 100 se zyada baar dharakta hai!",
+  "Bari barkat wala hai Allah, jo sab se behtareen banane wala hai. (Surah Al-Mu'minun 23:14)",
+  "Us andhere mein aap ka khayal kaun rakh raha tha? 👇"
+ ],
+ "hashtags": "#khilqat3d #pregnancy #bacha #quran #3danimation",
+ "sources": [
+  "https://my.clevelandclinic.org/health/articles/7247-fetal-development-stages-of-growth",
+  "https://quran.com/23:14"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "آپ کی شروعات، صرف ایک ننھے سے خلیے سے ہوئی!",
+   "ro": "Aap ki shuruaat, sirf ek nanhe se khaliye se hui!"
+  },
+  {
+   "id": "divide",
+   "ur": "وہ ایک سے دو ہوا، پھر چار، پھر آٹھ، اور بڑھتا چلا گیا۔",
+   "ro": "Wo ek se do hua, phir chaar, phir aath, aur barhta chala gaya."
+  },
+  {
+   "id": "beat",
+   "ur": "پانچویں ہفتے کے آخر تک، ننھا سا دل، ایک منٹ میں سو سے زیادہ بار دھڑکتا ہے۔",
+   "ro": "Paanchwein hafte ke aakhir tak, nanha sa dil, ek minute mein sau se zyada baar dharakta hai."
+  },
+  {
+   "id": "hand",
+   "ur": "اور دسویں ہفتے تک، ہاتھوں کی انگلیاں بھی بن جاتی ہیں۔",
+   "ro": "Aur daswein hafte tak, haathon ki ungliyan bhi ban jaati hain."
+  },
+  {
+   "id": "ayat",
+   "ur": "قرآن میں اللہ نے یہ مرحلے بتائے، اور پھر فرمایا، بڑی برکت والا ہے اللہ، جو سب سے بہترین بنانے والا ہے۔",
+   "ro": "Quran mein Allah ne ye marhale bataye, aur phir farmaya, bari barkat wala hai Allah, jo sab se behtareen banane wala hai."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، اس اندھیرے میں، آپ کا خیال کون رکھ رہا تھا؟",
+   "ro": "Sochein, us andhere mein, aap ka khayal kaun rakh raha tha?"
+  }
+ ],
+ "key": [
+  "khaliye",
+  "do",
+  "chaar",
+  "aath",
+  "dil",
+  "sau",
+  "dharakta",
+  "ungliyan",
+  "barkat",
+  "behtareen",
+  "kaun",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0
+}
