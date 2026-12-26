@@ -1,0 +1,74 @@
+{
+ "id": "a003-ant",
+ "subject": "ant",
+ "title": "Kuch cheentiyan toh apne sar aur pait takra kar khatra mehsoos karati hain!",
+ "caption": [
+  "Kuch cheentiyan toh apne sar aur pait takra kar khatra mehsoos karati hain! Kuch cheentiyan apne jism ke wazan se chhabbis sau guna zyada zor se kaat sakti hain",
+  "Quran mein ek cheenti ki baat likhi hai, jis ne apni poori basti ko khabardar kiya. (Surah An-Naml 27:18)",
+  "Sochein, is bareek kaarigari ke peechhe, kaun hai? 👇"
+ ],
+ "hashtags": "#khilqat3d #cheenti #ant #quran #3danimation",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Leafcutter_ant",
+  "https://en.wikipedia.org/wiki/Ant_colony",
+  "https://quran.com/27:18"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "03-chyunti:hook",
+   "tag": "",
+   "ur": "کچھ چیونٹیاں تو اپنے سَر اور پیٹ ٹکرا کر خطرہ محسوس کراتی ہیں!",
+   "ro": "Kuch cheentiyan toh apne sar aur pait takra kar khatra mehsoos karati hain!"
+  },
+  {
+   "id": "neck",
+   "src": "03-chyunti:neck",
+   "tag": "2600 GUNA",
+   "ur": "کچھ چیونٹیاں اپنے جسم کے وزن سے چھبیس سو گنا زیادہ زور سے کاٹ سکتی ہیں",
+   "ro": "Kuch cheentiyan apne jism ke wazan se chhabbis sau guna zyada zor se kaat sakti hain"
+  },
+  {
+   "id": "trail",
+   "src": "03-chyunti:trail",
+   "tag": "24 GHANTE",
+   "ur": "یہ چیونٹیاں ایک دن سے بھی کم وقت میں پورا درخت صاف کر سکتی ہیں",
+   "ro": "Yeh cheentiyan aik din se bhi kam waqt mein poora darakht saaf kar sakti hain"
+  },
+  {
+   "id": "pair",
+   "src": "03-chyunti:pair",
+   "tag": "ANTENNA",
+   "ur": "یہ چیونٹیاں آپس میں مِل کر اپنے اینٹینا چھو کر بات کرتی ہیں",
+   "ro": "Yeh cheentiyan aapas mein mil kar apne antenna chhoo kar baat karti hain"
+  },
+  {
+   "id": "antenna",
+   "src": "03-chyunti:antenna",
+   "tag": "20 CM",
+   "ur": "کچھ چیونٹیاں خطرہ محسوس ہونے پر بیس سینٹی دور تک دوسروں کو خبردار کرتی ہیں",
+   "ro": "Kuch cheentiyan khatra mehsoos hone par bees centimeter door tak dusron ko khabardar karti hain"
+  },
+  {
+   "id": "ayat",
+   "src": "03-chyunti:ayat",
+   "ur": "قرآن میں ایک چیونٹی کی بات لکھی ہے۔ اس نے کہا، اے چیونٹیو، اپنے گھروں میں چلی جاؤ، کہیں سلیمان اور ان کے لشکر، بے خبری میں تمہیں کچل نہ دیں۔",
+   "ro": "Quran mein ek cheenti ki baat likhi hai. Us ne kaha, ae cheentiyo, apne gharon mein chali jao, kahin Sulaiman aur un ke lashkar, be khabri mein tumhein kuchal na dein."
+  },
+  {
+   "id": "end",
+   "src": "03-chyunti:end",
+   "tag": "",
+   "ur": "سوچیں، اس باریک کاریگری کے پیچھے، کون ہے؟",
+   "ro": "Sochein, is bareek kaarigari ke peechhe, kaun hai?"
+  }
+ ],
+ "key": [
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "flip": 1,
+ "by": "gemini"
+}
