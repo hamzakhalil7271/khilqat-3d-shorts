@@ -1,0 +1,71 @@
+{
+ "id": "03-chyunti",
+ "title": "Is nanhi si cheenti ki taaqat dekhein",
+ "caption": [
+  "Cheenti apne wazan se 50 guna tak bhaari cheez utha sakti hai, aur is ki gardan ka jor 3000 guna se bhi zyada wazan seh sakta hai!",
+  "Quran mein ek cheenti ki baat likhi hai, jis ne apni poori basti ko khabardar kiya. (Surah An-Naml 27:18)",
+  "Sochein: itni nanhi si jaan ko apni basti ki fikr kis ne sikhai? 👇"
+ ],
+ "hashtags": "#khilqat3d #cheenti #ant #quran #3danimation",
+ "sources": [
+  "https://askabiologist.asu.edu/content/ant-factoids",
+  "https://news.osu.edu/with-their-amazing-necks-ants-dont-need-high-hopes-to-do-heavy-lifting/",
+  "https://quran.com/27:18"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "یہ ننھی سی چیونٹی، اپنے وزن سے پچاس گنا تک بھاری چیز اٹھا سکتی ہے!",
+   "ro": "Ye nanhi si cheenti, apne wazan se pachaas guna tak bhaari cheez utha sakti hai!"
+  },
+  {
+   "id": "neck",
+   "ur": "اس کی گردن کا ننھا سا جوڑ، تین ہزار گنا سے بھی زیادہ وزن سہہ سکتا ہے۔",
+   "ro": "Is ki gardan ka nanha sa jor, teen hazaar guna se bhi zyada wazan seh sakta hai."
+  },
+  {
+   "id": "trail",
+   "ur": "کھانا مل جائے، تو یہ راستے میں خوشبو چھوڑتی ہے، اور باقی چیونٹیاں اسی خوشبو پر چل پڑتی ہیں۔",
+   "ro": "Khaana mil jaye, to ye raaste mein khushbu chhorti hai, aur baaqi cheentiyan usi khushbu par chal parti hain."
+  },
+  {
+   "id": "antenna",
+   "ur": "یہ خوشبو، ناک سے نہیں، اپنے انٹینا سے سونگھتی ہے۔",
+   "ro": "Ye khushbu, naak se nahi, apne antenna se soonghti hai."
+  },
+  {
+   "id": "pair",
+   "ur": "اور خوشبو سے ہی پہچان لیتی ہے، کہ کون اپنی بستی کی ہے، اور کون نہیں۔",
+   "ro": "Aur khushbu se hi pehchaan leti hai, ke kaun apni basti ki hai, aur kaun nahi."
+  },
+  {
+   "id": "ayat",
+   "ur": "قرآن میں ایک چیونٹی کی بات لکھی ہے۔ اس نے کہا، اے چیونٹیو، اپنے گھروں میں چلی جاؤ، کہیں سلیمان اور ان کے لشکر، بے خبری میں تمہیں کچل نہ دیں۔",
+   "ro": "Quran mein ek cheenti ki baat likhi hai. Us ne kaha, ae cheentiyo, apne gharon mein chali jao, kahin Sulaiman aur un ke lashkar, be khabri mein tumhein kuchal na dein."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، اتنی ننھی سی جان کو، اپنی پوری بستی کی فکر کس نے سکھائی؟",
+   "ro": "Sochein, itni nanhi si jaan ko, apni poori basti ki fikr kis ne sikhai?"
+  }
+ ],
+ "key": [
+  "cheenti",
+  "pachaas",
+  "guna",
+  "wazan",
+  "gardan",
+  "teen",
+  "hazaar",
+  "khushbu",
+  "antenna",
+  "basti",
+  "quran",
+  "gharon",
+  "sulaiman",
+  "lashkar",
+  "fikr",
+  "kis"
+ ],
+ "buzz": 0
+}

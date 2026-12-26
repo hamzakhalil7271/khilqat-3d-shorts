@@ -63,6 +63,15 @@ def audio():
         if ty=='eyes': [add(np.sin(2*np.pi*(700+90*h)*np.arange(int(.12*SR))/SR)*np.exp(-np.arange(int(.12*SR))/SR*30),x+.75+.22*h,.10) for h in range(5)]
         if ty in('crop','spoon'): add(bp(nz(D-.5),150,700)*env(D-.5)*(1+.7*np.sin(np.arange(int((D-.5)*SR))/SR*2*np.pi*2.2)),x+.3,.07)
         if ty=='dance': add(buzz(D,bz)*(.55+.45*np.sign(np.sin(np.arange(int(D*SR))/SR*2*np.pi*1.1))),x,.07)
+        tick=lambda f,v,gap,a=.3: [add(np.sin(2*np.pi*np.cumsum(f*(1+.1*(h%4))+f*np.exp(-np.arange(int(.05*SR))/SR*60))/SR)*np.exp(-np.arange(int(.05*SR))/SR*70),x+a+h*gap,v) for h in range(int(max(0,D-a-.3)/gap))]
+        if ty in('trail','pair','weave','eat'): tick(420,.05,.115)
+        if ty=='antenna': tick(900,.05,.34)
+        if ty=='neck': [add(boom(.9,46),x+.3+h*1.25,.24) for h in range(int(D/1.25))]
+        if ty in('silk','spit'): add(bp(nz(D-.5),150,700)*env(D-.5)*(1+.7*np.sin(np.arange(int((D-.5)*SR))/SR*2*np.pi*1.8)),x+.3,.07)
+        if ty=='feet': tick(620,.06,.21)
+        if ty=='eye': tick(1100,.05,.16,D*.3)
+        if ty=='wings': add(buzz(D,bz),x,.13)
+        if ty=='fall': add(whoosh(.8),x+D*.02,.22); add(boom(1.6,44),x+D*.23,.34); [add(bp(nz(.10),1500,7000)*np.exp(-np.arange(int(.10*SR))/SR*45),x+D*.24+h*.11,.08*.88**h) for h in range(14)]
         if ty=='comb': [add(np.sin(2*np.pi*np.cumsum(260+30*(h%5)+200*np.exp(-np.arange(int(.10*SR))/SR*30))/SR)*np.exp(-np.arange(int(.10*SR))/SR*30),x+.3+h*.24,.09) for h in range(int((D-.6)/.24))]
         x+=D
     # soft wordless pad: no drums, no tune

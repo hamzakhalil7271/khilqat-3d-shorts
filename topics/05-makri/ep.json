@@ -1,0 +1,73 @@
+{
+ "id": "05-makri",
+ "title": "Fulaad se mazboot dhaaga, phir bhi sab se kamzor ghar",
+ "caption": [
+  "Makri ka resham apne wazan ke fulaad se 5 guna mazboot hota hai, phir bhi Quran is ke ghar ko sab se kamzor ghar kehta hai.",
+  "Jo log Allah ko chhor kar kisi aur ka sahara lete hain, un ki misaal makri jaisi hai. (Surah Al-Ankabut 29:41)",
+  "Sochein: aap ka asal sahara kaun hai? 👇"
+ ],
+ "hashtags": "#khilqat3d #makri #spider #quran #3danimation",
+ "sources": [
+  "https://www.livescience.com/32582-how-do-spiders-make-silk.html",
+  "https://uwm.edu/field-station/?p=407",
+  "https://quran.com/29:41"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "مکڑی کا یہ باریک دھاگا، اتنے ہی وزن کے فولاد سے، پانچ گنا مضبوط ہے!",
+   "ro": "Makri ka ye bareek dhaaga, utne hi wazan ke fulaad se, paanch guna mazboot hai!"
+  },
+  {
+   "id": "silk",
+   "ur": "اس کے جسم کے اندر، یہ ریشم پانی کی طرح مائع ہوتا ہے، اور باہر آتے آتے، ٹھوس دھاگا بن جاتا ہے۔",
+   "ro": "Is ke jism ke andar, ye resham paani ki tarah maaye hota hai, aur baahar aate aate, thos dhaaga ban jaata hai."
+  },
+  {
+   "id": "weave",
+   "ur": "اسی دھاگے سے یہ اپنا جال بُنتی ہے۔ کچھ دھاگے چپکتے ہیں، اور کچھ نہیں۔",
+   "ro": "Isi dhaage se ye apna jaal bunti hai. Kuch dhaage chipakte hain, aur kuch nahi."
+  },
+  {
+   "id": "eat",
+   "ur": "جال پرانا ہو جائے، تو کئی مکڑیاں اسے کھا لیتی ہیں، اور پھر نیا بُن لیتی ہیں۔",
+   "ro": "Jaal purana ho jaye, to kai makriyan use kha leti hain, aur phir naya bun leti hain."
+  },
+  {
+   "id": "ayat",
+   "ur": "لیکن اللہ قرآن میں فرماتا ہے، کہ سب گھروں سے کمزور گھر، مکڑی کا گھر ہے۔",
+   "ro": "Lekin Allah Quran mein farmata hai, ke sab gharon se kamzor ghar, makri ka ghar hai."
+  },
+  {
+   "id": "fall",
+   "ur": "یہ ان لوگوں کی مثال ہے، جو اللہ کو چھوڑ کر، کسی اور کا سہارا لیتے ہیں۔",
+   "ro": "Ye un logon ki misaal hai, jo Allah ko chhor kar, kisi aur ka sahara lete hain."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، آپ کا اصل سہارا کون ہے؟",
+   "ro": "Sochein, aap ka asal sahara kaun hai?"
+  }
+ ],
+ "key": [
+  "makri",
+  "dhaaga",
+  "fulaad",
+  "paanch",
+  "guna",
+  "mazboot",
+  "resham",
+  "thos",
+  "jaal",
+  "chipakte",
+  "naya",
+  "allah",
+  "quran",
+  "kamzor",
+  "ghar",
+  "misaal",
+  "sahara",
+  "kaun"
+ ],
+ "buzz": 0
+}

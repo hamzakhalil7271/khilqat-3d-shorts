@@ -1,0 +1,72 @@
+{
+ "id": "04-housefly",
+ "title": "Ye makkhi aap ka khaana pairon se chakhti hai",
+ "caption": [
+  "Ghar ki makkhi pairon se chakhti hai, aur khaane par pehle apna thook daalti hai!",
+  "Allah Quran mein farmata hai ke jinhein log Allah ke siwa pukaarte hain, wo sab mil kar ek makkhi bhi paida nahi kar sakte. (Surah Al-Hajj 22:73)",
+  "Sochein: is nanhi si makkhi ko kis ne banaya? 👇"
+ ],
+ "hashtags": "#khilqat3d #makkhi #housefly #quran #3danimation",
+ "sources": [
+  "https://animals.howstuffworks.com/insects/housefly.htm",
+  "https://quran.com/22:73"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "ur": "جو مکھی آپ کے کھانے پر بیٹھتی ہے، وہ پیروں سے چکھتی ہے!",
+   "ro": "Jo makkhi aap ke khaane par baithti hai, wo pairon se chakhti hai!"
+  },
+  {
+   "id": "feet",
+   "ur": "اس کے پیروں پر ننھے ننھے بال ہیں، جو زبان کی طرح ذائقہ پہچانتے ہیں۔",
+   "ro": "Is ke pairon par nanhe nanhe baal hain, jo zubaan ki tarah zaaiqa pehchaante hain."
+  },
+  {
+   "id": "spit",
+   "ur": "سخت کھانے پر، یہ پہلے اپنا تھوک ڈالتی ہے۔ کھانا گھل جاتا ہے، پھر یہ اسے چوس لیتی ہے۔",
+   "ro": "Sakht khaane par, ye pehle apna thook daalti hai. Khaana ghul jaata hai, phir ye use choos leti hai."
+  },
+  {
+   "id": "eye",
+   "ur": "اس کی ایک ایک آنکھ میں، تین ہزار سے زیادہ ننھی آنکھیں ہیں۔",
+   "ro": "Is ki ek ek aankh mein, teen hazaar se zyada nanhi aankhein hain."
+  },
+  {
+   "id": "wings",
+   "ur": "اور اس کے پر، ایک سیکنڈ میں دو سو سے بھی زیادہ بار پھڑپھڑاتے ہیں۔",
+   "ro": "Aur is ke par, ek second mein do sau se bhi zyada baar pharpharaate hain."
+  },
+  {
+   "id": "ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کہ جنہیں لوگ اللہ کے سوا پکارتے ہیں، وہ سب مل کر، ایک مکھی بھی پیدا نہیں کر سکتے۔",
+   "ro": "Allah Quran mein farmata hai, ke jinhein log Allah ke siwa pukaarte hain, wo sab mil kar, ek makkhi bhi paida nahi kar sakte."
+  },
+  {
+   "id": "end",
+   "ur": "سوچیں، پھر اس ننھی سی مکھی کو، کس نے بنایا؟",
+   "ro": "Sochein, phir is nanhi si makkhi ko, kis ne banaya?"
+  }
+ ],
+ "key": [
+  "makkhi",
+  "pairon",
+  "chakhti",
+  "zubaan",
+  "zaaiqa",
+  "thook",
+  "ghul",
+  "choos",
+  "teen",
+  "hazaar",
+  "aankhein",
+  "do",
+  "sau",
+  "second",
+  "allah",
+  "quran",
+  "paida",
+  "kis"
+ ],
+ "buzz": 210
+}
