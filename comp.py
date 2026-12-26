@@ -31,7 +31,8 @@ def video(out):
         G=groups(s['words']); n=round(s['dur']*FPS); tg=None; t0=0; nf=len(glob.glob(f'w/f{i}/*.jpg'))
         for j in range(n):
             t=j/FPS; q=min(nf-1,j*nf//n); im=Image.open(f'w/f{i}/{q:04d}.jpg').convert('RGB').resize((W,H),Image.LANCZOS)
-            L=json.load(open(f'w/f{i}/{q:04d}.json')); x=L[0]['t'] if L else None; k=''.join(c for c in x if not c.isdigit()) if x else None
+            if E.get('flip'): im=im.transpose(Image.FLIP_LEFT_RIGHT)
+            L=json.load(open(f'w/f{i}/{q:04d}.json')); x=L[0]['t'] if L else None; x=(s['tag'] if t>.35 and s['tag'] else None) if 'tag' in s else x; k=''.join(c for c in x if not c.isdigit()) if x else None
             if k!=tg: tg=k;t0=t
             if x: paste(im,C.setdefault(x,tag(x)),W/2,330,pop(t-t0))
             for a,g in enumerate(G):
