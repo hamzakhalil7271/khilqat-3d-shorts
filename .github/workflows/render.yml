@@ -72,6 +72,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -yqq $APT >/dev/null && pip install -q pillow==13.0.0 numpy==2.5.5 scipy==1.18.1
           mkdir -p w && cp -r art/voice/. w/; for d in art/part-*; do s=$(basename $d | cut -d- -f2); mkdir -p w/f$s; find $d -type f -exec cp {} w/f$s/ \;; done
           python comp.py "$ID.mp4" && ffmpeg -y -v error -ss 1.2 -i "$ID.mp4" -frames:v 1 "$ID-cover.jpg"
+          pip install -q pillow numpy; python outro.py "$ID.mp4" || echo "::warning::outro skipped"
           python release_json.py "$ID" "${{ github.repository }}"
           gh release delete "$ID" -y --cleanup-tag 2>/dev/null || true
           gh release create "$ID" "$ID.mp4" "$ID-cover.jpg" -t "$ID" -n "Khilqat 3D"
