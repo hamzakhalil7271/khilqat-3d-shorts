@@ -16,8 +16,8 @@ jobs:
       - run: python writer/khilqat.py
         env: {GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', PYTHONUNBUFFERED: '1'}
       - run: |
-          if [ -n "$(git status --porcelain writer/out writer/index.json)" ]; then
+          if [ -n "$(git status --porcelain writer/out writer/index.json writer/winners.json)" ]; then
             git config user.name khilqat-bot; git config user.email khilqat-bot@users.noreply.github.com
-            git add writer/out writer/index.json; git commit -qm "Khilqat: new script"
+            git add writer/out writer/index.json; git add writer/winners.json 2>/dev/null || true; git commit -qm "Khilqat: new script"
             for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 7; done; exit 1
           fi

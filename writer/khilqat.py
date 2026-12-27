@@ -11,6 +11,8 @@ def models():
     v=lambda n:[float(x) for x in re.findall(r'gemini-(\d+(?:\.\d+)?)',n)]; f=[m for m in M if re.fullmatch(r'models/gemini-[\d.]+-flash(-lite)?',m)]
     f.sort(key=lambda n:-v(n)[0]); return [m for m in f if 'lite' not in m][:5]+[m for m in f if 'lite' in m][:2]
 MODELS=[]
+from winner import hint,title_problem
+CHANNEL='UC5HgAOhpPHmL7kVtAPmukew'
 def ask(prompt,temp=.7):
     global MODELS
     MODELS=MODELS or models(); last=None
@@ -80,6 +82,7 @@ def obj(x,key='lines'):
     while isinstance(x,list) and len(x)==1 and isinstance(x[0],(dict,list)): x=x[0]
     return x if isinstance(x,dict) else {key:x}
 def main():
+    hint(CHANNEL)
     ls=lambda p:os.listdir(os.path.join(R,'..',p))
     top=set(ls('topics')); ready={x[:-5] for x in ls('ready') if x.endswith('.json')}; out=[json.load(open(f,encoding='utf-8')) for f in sorted(glob.glob(R+'/out/*.json'))]; ids={o['id'] for o in out}
     left=len((top|ids)-ready); print('stock',left)
@@ -105,6 +108,7 @@ def write(s,out):
         E=obj(ask(f'''Write lines for a 25 second 3D short in simple, natural, spoken Pakistani Urdu about: {s}. Viewers should be amazed by TRUE facts.
 Use ONLY facts stated in the SOURCE TEXT, no exaggeration. Do not repeat these facts, already used: {json.dumps(used[-60:])}
 Nothing about religion, God, evolution, sex, killing, hunting, disease or medicine.
+{hint(CHANNEL)}The opening ideas above are for the hooks, but a hook here is always a statement.
 Give 3 different "hooks" (the most surprising facts, each one short full exclamation of 7-14 words that names the subject; a statement, never a question) and 6 different "facts" (each one full simple sentence of 8-18 words, one fact only).
 Every line must be clear and not misleading when heard alone: say whose temperature, size, age, speed and so on is meant.
 "words" is the line as a list of pairs, one pair for every single Urdu word: [Urdu script word, the same word in Roman Urdu]. Keep commas and the final mark attached to the word in both. Numbers are written as words, never digits. No English letters in the Urdu half.
