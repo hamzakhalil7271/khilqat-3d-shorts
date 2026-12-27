@@ -1,0 +1,73 @@
+{
+ "id": "a004-baby",
+ "subject": "baby",
+ "title": "Nannehe bache ki pehli dharkan paanchween hafte shuru hoti hai!",
+ "caption": [
+  "Nannehe bache ki pehli dharkan paanchween hafte shuru hoti hai! Nannehe bache ka sar is ke poore jism ka taqriban aadha hissa hota hai.",
+  "Bari barkat wala hai Allah, jo sab se behtareen banane wala hai. (Surah Al-Mu'minun 23:14)",
+  "Sochein, kya aap ne pehle kabhi, is par ghaur kiya tha? 👇"
+ ],
+ "hashtags": "#khilqat3d #pregnancy #bacha #quran #3danimation",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fetus",
+  "https://en.wikipedia.org/wiki/Prenatal_development",
+  "https://quran.com/23:14"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "13-bacha:hook",
+   "tag": "",
+   "ur": "ننہے بچے کی پہلی دھڑکن پانچویں ہفتے شروع ہوتی ہے!",
+   "ro": "Nannehe bache ki pehli dharkan paanchween hafte shuru hoti hai!"
+  },
+  {
+   "id": "hand",
+   "src": "13-bacha:hand",
+   "tag": "AADHA",
+   "ur": "ننہے بچے کا سر اس کے پورے جسم کا تقریباً ادھا حصہ ہوتا ہے۔",
+   "ro": "Nannehe bache ka sar is ke poore jism ka taqriban aadha hissa hota hai."
+  },
+  {
+   "id": "beat",
+   "src": "13-bacha:beat",
+   "tag": "NARM",
+   "ur": "بچے کی ہڈیاں پوری بن چکتی ہیں مگر نرم رہتی ہیں۔",
+   "ro": "Bache ki haddiyan poori ban chakti hain magar narm rehti hain."
+  },
+  {
+   "id": "end",
+   "src": "13-bacha:end",
+   "tag": "AWAZ",
+   "ur": "بچہ پیٹ کے اندھیرے میں آوازیں اور زبان کو پہچاننے لگتا ہے۔",
+   "ro": "Bacha peet ke andhere mein aawazein aur zabaan ko pehchanne lagta hai."
+  },
+  {
+   "id": "ayat",
+   "src": "13-bacha:ayat",
+   "ur": "قرآن میں اللہ نے یہ مرحلے بتائے، اور پھر فرمایا، بڑی برکت والا ہے اللہ، جو سب سے بہترین بنانے والا ہے۔",
+   "ro": "Quran mein Allah ne ye marhale bataye, aur phir farmaya, bari barkat wala hai Allah, jo sab se behtareen banane wala hai."
+  },
+  {
+   "id": "end2",
+   "src": "13-bacha:hook",
+   "tag": "",
+   "ur": "سوچیں، کیا آپ نے پہلے کبھی، اس پر غور کیا تھا؟",
+   "ro": "Sochein, kya aap ne pehle kabhi, is par ghaur kiya tha?"
+  }
+ ],
+ "key": [
+  "barqi sargarmi",
+  "aadha hissa",
+  "narm haddiyan",
+  "ghane baal",
+  "linear barhna",
+  "zabaan pehchan",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "flip": 0,
+ "by": "gemini"
+}
