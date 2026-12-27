@@ -4,7 +4,7 @@ out=open(os.environ.get('GITHUB_OUTPUT','/dev/stdout'),'a'); pick=os.environ.get
 ready={os.path.basename(f)[:-5]:json.load(open(f)) for f in glob.glob('ready/*.json')}
 if sys.argv[1]=='pick':
     T=[t for t in sorted(os.listdir('topics')) if t not in ready]
-    if os.environ.get('EVENT')=='schedule' and any(time.time()-r['created']<14*3600 for r in ready.values()): T=[]
+    if os.environ.get('EVENT')=='schedule' and any(time.time()-r['created']<5*3600 for r in ready.values()): T=[]
     if pick: T=[t for t in os.listdir('topics') if t==pick or t.startswith(pick+'-')] or sys.exit('no such topic')
     print('id='+(T[0] if T else ''),file=out); print('left',len(T))
 else:

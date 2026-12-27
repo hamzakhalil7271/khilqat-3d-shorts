@@ -9,8 +9,8 @@ def http(u,body=None,h={}):
 def models():
     M=[m['name'] for m in http(API+'models?pageSize=200',h={'x-goog-api-key':KEY})['models'] if 'generateContent' in m.get('supportedGenerationMethods',[])]
     v=lambda n:[float(x) for x in re.findall(r'gemini-(\d+(?:\.\d+)?)',n)]; f=[m for m in M if re.fullmatch(r'models/gemini-[\d.]+-flash(-lite)?',m)]
-    f.sort(key=lambda n:-v(n)[0]); return [m for m in f if 'lite' not in m][:5]+[m for m in f if 'lite' in m][:2]
-MODELS=[]
+    f.sort(key=lambda n:-v(n)[0]); return [m for m in f if 'lite' not in m][:5]+([m for m in f if 'lite' in m][:2] if LITE else [])
+MODELS=[]; LITE=False      # the weaker 'lite' models are only used when the stock is nearly empty
 from winner import hint,title_problem
 CHANNEL='UC5HgAOhpPHmL7kVtAPmukew'
 def ask(prompt,temp=.7):
@@ -53,6 +53,23 @@ def clean(a,b):
     a=''.join(c for c in unicodedata.normalize('NFKC',a) if c=='\u200c' or unicodedata.category(c)!='Cf').translate(MARK)
     b=''.join(c for c in unicodedata.normalize('NFKD',b.replace('’',"'").replace('‘',"'").replace('۔','.').replace('،',',').replace('؟','?')) if unicodedata.category(c) not in('Cf','Mn'))
     return a.strip('\u200c'),b
+bare=lambda a:''.join(c for c in unicodedata.normalize('NFKC',a) if unicodedata.category(c)[0]=='L')
+TWO={'دور','بنا','سن','شیر','علم','مل'}      # words with a second reading that the hand-made scripts do not show
+def spellings():
+    """Urdu word -> Roman spelling, from the hand-made scripts; only words that are always written the same way there"""
+    D={}
+    for f in sorted(glob.glob(os.path.join(R,'..','topics','[0-9]*','ep.json'))):
+        for s in json.load(open(f,encoding='utf-8'))['scenes']:
+            u,r=s['ur'].split(),s['ro'].split()
+            if len(u)==len(r):
+                for a,b in zip(u,r): D.setdefault(bare(a),set()).add(re.sub('[^a-z]','',b.lower()))
+    return {a:min(b) for a,b in D.items() if a and len(b)==1 and min(b) and a not in TWO}
+SPELL=spellings()
+def spell(a,b):
+    """the usual spelling of this word; the punctuation and first capital of b stay"""
+    w=SPELL.get(bare(a)); m=re.fullmatch(r"([^A-Za-z]*)([A-Za-z](?:[A-Za-z'-]*[A-Za-z])?)([^A-Za-z]*)",b)
+    if not w or not m or ' ' in a or '\u200c' in a: return b
+    return m[1]+(w.capitalize() if m[2][0].isupper() else w)+m[3]
 def line(x,hook=False):
     """word pairs [["یہ","ye"],...] -> ur, ro with the same number of words; returns None when unusable"""
     u,r=[],[]
@@ -62,7 +79,7 @@ def line(x,hook=False):
         a,b=clean(*(' '.join(str(q or '').split()) for q in p))
         if not a or not b or b in ',.!?': continue
         if len(a.split())!=len(b.split()): a=a.replace(' ','\u200c'); b=b.replace(' ','-')
-        u.append(a); r.append(b)
+        u.append(a); r.append(spell(a,b))
     u,r=' '.join(u),' '.join(r); r=r[:1].upper()+r[1:]
     if not UR.match(u) or re.search(r'[\u0660-\u0669\u06F0-\u06F9]',u) or not RO.match(r): return print('  bad letters:',r,'|',ascii(''.join(sorted({c for c in u if not UR.match(c)}|{c for c in r if not RO.match(c)}))),'|',u)
     if not 5<=len(r.split())<=22: return print('  bad length:',r)
@@ -82,10 +99,11 @@ def obj(x,key='lines'):
     while isinstance(x,list) and len(x)==1 and isinstance(x[0],(dict,list)): x=x[0]
     return x if isinstance(x,dict) else {key:x}
 def main():
+    global LITE
     hint(CHANNEL)
     ls=lambda p:os.listdir(os.path.join(R,'..',p))
     top=set(ls('topics')); ready={x[:-5] for x in ls('ready') if x.endswith('.json')}; out=[json.load(open(f,encoding='utf-8')) for f in sorted(glob.glob(R+'/out/*.json'))]; ids={o['id'] for o in out}
-    left=len((top|ids)-ready); print('stock',left)
+    left=len((top|ids)-ready); LITE=left<8; print('stock',left,'| lite models',LITE)
     auto=[i for i in top|ids if i not in ready and i[0]=='a']; print('automatic reserve',len(auto))
     if len(auto)>=int(os.environ.get('TARGET','6')): print('enough stock'); return
     if not KEY:
@@ -99,7 +117,7 @@ def main():
         except (KeyError,TypeError,AttributeError,ValueError,OSError) as x: print('failed',s,repr(x))
         except SystemExit as x: print(x); break
         if ok: break
-    if not ok and left<10: sys.exit('Khilqat 3D: stock is low and no new script could be written')
+    if not ok and left<8: sys.exit('Khilqat 3D: stock is low and no new script could be written')
 def write(s,out):
     k=K[s]; src=[w for w in (wiki(t) for t in random.sample(k['wiki'],min(2,len(k['wiki'])))) if w]
     if not src: return print('no source',s)
@@ -132,6 +150,7 @@ SOURCE TEXT:
         V=obj(ask(f'''You are a strict fact checker and native Urdu editor. Judge every line by itself.
 ok=true only if: the English proof fully supports the Urdu line with no exaggeration or wrong number; ur and ro say the same; the Urdu is correct, natural and easy to understand; the tag (if any) is true; it does not repeat one of these, also not in other words: {json.dumps(used[-60:])}.
 ok=false also when a listener who does not know the source would misunderstand the line (for example body temperature that sounds like the weather, or weeks of pregnancy that sound like weeks after birth), or when the "picture" shown with it clearly contradicts the words.
+ok=false also when any Roman word is misspelt or not the usual Pakistani texting spelling (usual: sakta, sakti, chuki, nanhe, pait, hoti hain); when a rare word is used where a common one exists (azlaat instead of patthe); or when "ye" speaks of the whole kind of animal but the fact is true only for one species that the line does not name.
 Return JSON with one entry for EVERY id, no id left out: {{"lines":[{{"id":"h1","ok":true,"score":1-10,"problem":""}}]}}. score = how surprising and well said.
 IDS: {json.dumps(list(L))}
 LINES: {json.dumps({a:dict(ur=x['ur'],ro=x['ro'],tag=x['tag'],picture=k['shots'].get(x['shot'],''),proof=x['quote']) for a,x in L.items()},ensure_ascii=False)}''',0))
