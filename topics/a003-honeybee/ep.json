@@ -1,0 +1,74 @@
+{
+ "id": "a003-honeybee",
+ "subject": "honeybee",
+ "title": "Malka shehad ki makkhi ek din mein apne wazan se zyada anday deti hai!",
+ "hashtags": "#khilqat3d #shehad #honeybee #quran #3danimation",
+ "caption": [
+  "Malka shehad ki makkhi ek din mein apne wazan se zyada anday deti hai! Garmi ke dinon mein shehad ki makkhi apne munh se qatra nikaal kar sar thanda karti hai.",
+  "Un ke pait se ek mashroob nikalta hai jis mein logon ke liye shifa hai. (Surah An-Nahl 16:68-69)",
+  "Sochein, is bareek kaarigari ke peechhe, kaun hai? 👇"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Honey_bee",
+  "https://en.wikipedia.org/wiki/Western_honey_bee",
+  "https://quran.com/16:68-69"
+ ],
+ "key": [
+  "malka",
+  "shehad",
+  "makkhi",
+  "anday",
+  "hararat",
+  "paintes",
+  "chhatte",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 230,
+ "flip": 1,
+ "by": "gemini",
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "02-makkhi:hook",
+   "ur": "ملکہ شہد کی مکھی ایک دن میں اپنے وزن سے زیادہ انڈے دیتی ہے!",
+   "ro": "Malka shehad ki makkhi ek din mein apne wazan se zyada anday deti hai!",
+   "tag": ""
+  },
+  {
+   "id": "eyes",
+   "src": "02-makkhi:eyes",
+   "ur": "گرمی کے دنوں میں شہد کی مکھی اپنے منہ سے قطرہ نکال کر سر ٹھنڈا کرتی ہے۔",
+   "ro": "Garmi ke dinon mein shehad ki makkhi apne munh se qatra nikaal kar sar thanda karti hai.",
+   "tag": "SAR THANDA"
+  },
+  {
+   "id": "dance",
+   "src": "02-makkhi:dance",
+   "ur": "شہد کی مکھیاں سردیوں میں چھتے کے اندر اکٹھی ہو کر حرارت پیدا کرتی ہیں۔",
+   "ro": "Shehad ki makkhiyan sardiyon mein chhatte ke andar ikatthi ho kar hararat paida karti hain.",
+   "tag": "HARARAT PAIDA"
+  },
+  {
+   "id": "comb",
+   "src": "02-makkhi:comb",
+   "ur": "شہد کی مکھی کے چھتے میں صرف ایک ملکہ تمام انڈے دیتی ہے۔",
+   "ro": "Shehad ki makkhi ke chhatte mein sirf ek malka tamam anday deti hai.",
+   "tag": "EK MALKA"
+  },
+  {
+   "id": "ayat",
+   "src": "02-makkhi:ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کہ مکھیوں کے پیٹ سے ایک مشروب نکلتا ہے، جس میں لوگوں کے لیے شفا ہے۔",
+   "ro": "Allah Quran mein farmata hai, ke makkhiyon ke pait se ek mashroob nikalta hai, jis mein logon ke liye shifa hai."
+  },
+  {
+   "id": "end",
+   "src": "02-makkhi:end",
+   "ur": "سوچیں، اس باریک کاریگری کے پیچھے، کون ہے؟",
+   "ro": "Sochein, is bareek kaarigari ke peechhe, kaun hai?",
+   "tag": ""
+  }
+ ]
+}
