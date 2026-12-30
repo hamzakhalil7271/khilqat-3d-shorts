@@ -1,0 +1,75 @@
+{
+ "id": "a004-moon",
+ "subject": "moon",
+ "title": "Log samajhte hain zameen chaand ko kheenchti hai magar sooraj ka zor dogna hai!",
+ "hashtags": "#khilqat3d #chaand #moon #quran #3danimation",
+ "caption": [
+  "Log samajhte hain zameen chaand ko kheenchti hai magar sooraj ka zor dogna hai! Chaand aur zameen ke darmiyan ausat faasla teen laakh chaurasi hazaar kilo meter hai.",
+  "Aur chaand ki Hum ne manzilein muqarrar kar di, yahan tak ke wo khajoor ki purani tehni jaisa ho jaata hai. (Surah Ya-Sin 36:39)",
+  "Sochein, kya aap ne pehle kabhi, is par ghaur kiya tha? 👇"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tide",
+  "https://en.wikipedia.org/wiki/Orbit_of_the_Moon",
+  "https://quran.com/36:39"
+ ],
+ "key": [
+  "chaand",
+  "zameen",
+  "sooraj",
+  "kashish",
+  "samandar",
+  "lehrein",
+  "faasla",
+  "gardish",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "flip": 0,
+ "by": "gemini",
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "14-chaand:hook",
+   "ur": "لوگ سمجھتے ہیں زمین چاند کو کھینچتی ہے مگر سورج کا زور دوگنا ہے!",
+   "ro": "Log samajhte hain zameen chaand ko kheenchti hai magar sooraj ka zor dogna hai!",
+   "tag": ""
+  },
+  {
+   "id": "rate",
+   "src": "14-chaand:rate",
+   "ur": "چاند اور زمین کے درمیان اوسط فاصلہ تین لاکھ چوراسی ہزار کلو میٹر ہے۔",
+   "ro": "Chaand aur zameen ke darmiyan ausat faasla teen laakh chaurasi hazaar kilo meter hai.",
+   "tag": "FAASLA"
+  },
+  {
+   "id": "end",
+   "src": "14-chaand:end",
+   "ur": "چاند ہمیشہ اپنا ایک ہی رخ زمین کی طرف رکھ کر گردش کرتا ہے۔",
+   "ro": "Chaand hamesha apna ek hi rukh zameen ki taraf rakh kar gardish karta hai.",
+   "tag": "AIK RUKH"
+  },
+  {
+   "id": "tide",
+   "src": "14-chaand:tide",
+   "ur": "چاند کی کشش زمین کی سخت سطح کو بھی چند سینٹی میٹر اوپر اٹھاتی ہے۔",
+   "ro": "Chaand ki kashish zameen ki sakht satah ko bhi chand centi meter oopar uthati hai.",
+   "tag": "THOOS ZAMEEN"
+  },
+  {
+   "id": "ayat",
+   "src": "14-chaand:ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کہ ہم نے چاند کی منزلیں مقرر کیں، یہاں تک کہ وہ، کھجور کی پرانی ٹہنی جیسا ہو جاتا ہے۔",
+   "ro": "Allah Quran mein farmata hai, ke Hum ne chaand ki manzilein muqarrar keen, yahan tak ke wo, khajoor ki purani tehni jaisa ho jaata hai."
+  },
+  {
+   "id": "end2",
+   "src": "14-chaand:hook",
+   "ur": "سوچیں، کیا آپ نے پہلے کبھی، اس پر غور کیا تھا؟",
+   "ro": "Sochein, kya aap ne pehle kabhi, is par ghaur kiya tha?",
+   "tag": ""
+  }
+ ]
+}
