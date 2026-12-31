@@ -1,0 +1,75 @@
+{
+ "id": "a005-spider",
+ "subject": "spider",
+ "title": "Makri ki aath taangon mein phailne wale patthe bilkul nahi hote!",
+ "caption": [
+  "Makri ki aath taangon mein phailne wale patthe bilkul nahi hote! Makri ke jism mein resham banane wale chhe mukhtalif ghudood ho sakte hain.",
+  "Jo log Allah ko chhor kar kisi aur ka sahara lete hain, un ki misaal makri jaisi hai. (Surah Al-Ankabut 29:41)",
+  "Sochein, ye sab, kis ki qudrat hai? 👇"
+ ],
+ "hashtags": "#khilqat3d #makri #spider #quran #3danimation",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Spider",
+  "https://en.wikipedia.org/wiki/Spider_web",
+  "https://quran.com/29:41"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "05-makri:hook",
+   "tag": "",
+   "ur": "مکڑی کی آٹھ ٹانگوں میں پھیلنے والے پٹھے بالکل نہیں ہوتے!",
+   "ro": "Makri ki aath taangon mein phailne wale patthe bilkul nahi hote!"
+  },
+  {
+   "id": "silk",
+   "src": "05-makri:silk",
+   "tag": "6 GHUDOOD",
+   "ur": "مکڑی کے جسم میں ریشم بنانے والے چھ مختلف غدود ہو سکتے ہیں۔",
+   "ro": "Makri ke jism mein resham banane wale chhe mukhtalif ghudood ho sakte hain."
+  },
+  {
+   "id": "weave",
+   "src": "05-makri:weave",
+   "tag": "NO ANTENNA",
+   "ur": "حشرات کے برعکس مکڑی کے جسم پر کوئی اینٹینا نہیں ہوتا۔",
+   "ro": "Hashraat ke bar-aks makri ke jism par koi antenna nahi hota."
+  },
+  {
+   "id": "fall",
+   "src": "05-makri:fall",
+   "tag": "CHHOTI MAKRI",
+   "ur": "سب سے چھوٹی مکڑی کے جسم کی لمبائی ایک ملی میٹر سے بھی کم ہے۔",
+   "ro": "Sab se chhoti makri ke jism ki lambai ek milli meter se bhi kam hai."
+  },
+  {
+   "id": "ayat",
+   "src": "05-makri:ayat",
+   "ur": "لیکن اللہ قرآن میں فرماتا ہے، کہ سب گھروں سے کمزور گھر، مکڑی کا گھر ہے۔",
+   "ro": "Lekin Allah Quran mein farmata hai, ke sab gharon se kamzor ghar, makri ka ghar hai."
+  },
+  {
+   "id": "end",
+   "src": "05-makri:end",
+   "tag": "",
+   "ur": "سوچیں، یہ سب، کس کی قدرت ہے؟",
+   "ro": "Sochein, ye sab, kis ki qudrat hai?"
+  }
+ ],
+ "key": [
+  "makri",
+  "aqsaam",
+  "patthe",
+  "aankhon",
+  "antenna",
+  "dabao",
+  "ghudood",
+  "taangon",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 0,
+ "flip": 1,
+ "by": "gemini"
+}
