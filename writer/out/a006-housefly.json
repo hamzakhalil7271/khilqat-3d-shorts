@@ -1,0 +1,75 @@
+{
+ "id": "a006-housefly",
+ "subject": "housefly",
+ "title": "Aam makkhi insaan ke muqaablay mein saat guna zyada tezi se dekhti hai!",
+ "caption": [
+  "Aam makkhi insaan ke muqaablay mein saat guna zyada tezi se dekhti hai! Makkhi ki tez nazar ki wajah se use insaan ki har harkat sust raftaar nazar aati hai.",
+  "Allah Quran mein farmata hai ke jinhein log Allah ke siwa pukaarte hain, wo sab mil kar ek makkhi bhi paida nahi kar sakte. (Surah Al-Hajj 22:73)",
+  "Sochein, ye hikmat, kahan se aayi? 👇"
+ ],
+ "hashtags": "#khilqat3d #makkhi #housefly #quran #3danimation",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Housefly",
+  "https://en.wikipedia.org/wiki/Fly",
+  "https://quran.com/22:73"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "src": "04-housefly:hook",
+   "tag": "",
+   "ur": "عام مکھی انسان کے مقابلے میں سات گنا زیادہ تیزی سے دیکھتی ہے!",
+   "ro": "Aam makkhi insaan ke muqaablay mein saat guna zyada tezi se dekhti hai!"
+  },
+  {
+   "id": "eye",
+   "src": "04-housefly:eye",
+   "tag": "SLOW MOTION",
+   "ur": "مکھی کی تیز نظر کی وجہ سے اسے انسان کی ہر حرکت سست رفتار نظر آتی ہے۔",
+   "ro": "Makkhi ki tez nazar ki wajah se use insaan ki har harkat sust raftaar nazar aati hai."
+  },
+  {
+   "id": "wings",
+   "src": "04-housefly:wings",
+   "tag": "50 MILLISECOND",
+   "ur": "مکھی اڑتے ہوئے صرف پچاس ملی سیکنڈ میں نوے درجے کا موڑ کاٹ سکتی ہے۔",
+   "ro": "Makkhi urtay hue sirf pachaas milli second mein navve darjay ka morr kaat sakti hai."
+  },
+  {
+   "id": "feet",
+   "src": "04-housefly:feet",
+   "tag": "CHIPKAY PAIR",
+   "ur": "مکھی کے پنجوں تلے چپکنے والی گدیاں اسے ہموار دیواروں اور چھت پر چلاتی ہیں۔",
+   "ro": "Makkhi ke panjon talay chipaknay wali gaddiyan use hamwaar deewaron aur chhat par chalaati hain."
+  },
+  {
+   "id": "ayat",
+   "src": "04-housefly:ayat",
+   "ur": "اللہ قرآن میں فرماتا ہے، کہ جنہیں لوگ اللہ کے سوا پکارتے ہیں، وہ سب مل کر، ایک مکھی بھی پیدا نہیں کر سکتے۔",
+   "ro": "Allah Quran mein farmata hai, ke jinhein log Allah ke siwa pukaarte hain, wo sab mil kar, ek makkhi bhi paida nahi kar sakte."
+  },
+  {
+   "id": "end",
+   "src": "04-housefly:end",
+   "tag": "",
+   "ur": "سوچیں، یہ حکمت، کہاں سے آئی؟",
+   "ro": "Sochein, ye hikmat, kahan se aayi?"
+  }
+ ],
+ "key": [
+  "makkhi",
+  "nazar",
+  "sust",
+  "aankhein",
+  "sponge",
+  "chhat",
+  "tawazun",
+  "par",
+  "allah",
+  "quran",
+  "kis"
+ ],
+ "buzz": 210,
+ "flip": 0,
+ "by": "gemini"
+}
