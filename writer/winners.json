@@ -20,19 +20,25 @@
 "Hr6BakmBSFk": {
 "title": "Ye makkhi aap ka khaana pairon se chakhti hai",
 "day": "2026-12-29",
-"views": 200,
+"views": 203,
 "ripe": true
 },
 "F5xmim7HpJk": {
 "title": "Fulaad se mazboot dhaaga, phir bhi sab se kamzor ghar",
 "day": "2026-12-30",
-"views": 42,
-"ripe": false
+"views": 46,
+"ripe": true
 },
 "WML8sXnVU_Y": {
 "title": "Oont ke kohaan mein paani nahi hota!",
 "day": "2026-12-31",
-"views": 21,
+"views": 27,
+"ripe": false
+},
+"71kIQOERKs8": {
+"title": "Aap ki aankh har cheez ulti dekhti hai!",
+"day": "2027-01-01",
+"views": 127,
 "ripe": false
 }
 }
