@@ -2,7 +2,7 @@
 "tNieDOLylmQ": {
 "title": "Duniya ka sab se khatarnak janwar",
 "day": "2026-12-26",
-"views": 287,
+"views": 289,
 "ripe": true
 },
 "r_6wLXYXazw": {
@@ -20,7 +20,7 @@
 "Hr6BakmBSFk": {
 "title": "Ye makkhi aap ka khaana pairon se chakhti hai",
 "day": "2026-12-29",
-"views": 204,
+"views": 205,
 "ripe": true
 },
 "F5xmim7HpJk": {
@@ -32,13 +32,19 @@
 "WML8sXnVU_Y": {
 "title": "Oont ke kohaan mein paani nahi hota!",
 "day": "2026-12-31",
-"views": 40,
-"ripe": false
+"views": 43,
+"ripe": true
 },
 "71kIQOERKs8": {
 "title": "Aap ki aankh har cheez ulti dekhti hai!",
 "day": "2027-01-01",
-"views": 975,
+"views": 1009,
+"ripe": false
+},
+"j8z7GUS-of4": {
+"title": "Parinday ki haddiyan andar se khaali kyun hoti hain?",
+"day": "2027-01-02",
+"views": 0,
 "ripe": false
 }
 }
